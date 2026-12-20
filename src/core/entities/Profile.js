@@ -1,2 +1,6 @@
-class Profile {}
-export default Profile
+export class Profile {
+	constructor({ id, name }) {
+		this.id = id
+		this.name = name
+	}
+}
