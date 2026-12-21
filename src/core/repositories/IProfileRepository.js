@@ -3,8 +3,8 @@ export class IProfileRepository {
 		throw new Error('method getAll() has to be implemented')
 	}
 
-	async add(profile) {
-		throw new Error('method add() has to be implemented')
+	async save(profile) {
+		throw new Error('method save() has to be implemented')
 	}
 
 	async update(id, profile) {

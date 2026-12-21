@@ -8,7 +8,7 @@ export class ITransactionRepository {
 	}
 
 	async add(transaction) {
-		throw new Error('method add() has to be implemented')
+		throw new Error('method save() has to be implemented')
 	}
 
 	async update(id, transaction) {
