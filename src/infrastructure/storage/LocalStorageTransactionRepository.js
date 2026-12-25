@@ -29,7 +29,7 @@ export class LocalStorageTransactionRepository extends ITransactionRepository {
 			throw new Error('Transaction must have an id')
 		}
 		const transactions = await this.getAll()
-		const newTransactions = [...transactions, transaction]
+		const newTransactions = [transaction, ...transactions]
 		const jsonTransactions = newTransactions.map(tr => transactionToJson(tr))
 		localStorage.setItem(STORAGE_KEY, JSON.stringify(jsonTransactions))
 		return transaction
@@ -56,7 +56,7 @@ export class LocalStorageTransactionRepository extends ITransactionRepository {
 			transaction => transaction.id !== id,
 		)
 		if (transactions.length === newTransactions.length) {
-			throw new Error('delete transaction was not found')
+			throw new Error('transaction was not found')
 		}
 		const jsonTransactions = newTransactions.map(tr => transactionToJson(tr))
 		localStorage.setItem(STORAGE_KEY, JSON.stringify(jsonTransactions))

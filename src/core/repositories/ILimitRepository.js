@@ -3,8 +3,8 @@ export class ILimitRepository {
 		throw new Error('method getAll() has to be implemented')
 	}
 
-	async save(limit) {
-		throw new Error('method save() has to be implemented')
+	async add(limit) {
+		throw new Error('method add() has to be implemented')
 	}
 
 	async update(id, limit) {
